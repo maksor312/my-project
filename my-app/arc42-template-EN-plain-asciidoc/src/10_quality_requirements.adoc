@@ -1,0 +1,54 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-quality-scenarios]]
+== Quality Requirements
+
+Usability: the application must be easy to use for HR managers and seniors.
+Maintainability: code should be modular and documented to allow easy updates or features addition.
+Perfomance: operations like loading intern list or saving data must be near-instant.
+Reliability: all intern data must be saved to the local SQLite database.
+Security: No external access is allowed. Runs locally only.
+
+== Quality Tree
+
+
+
+
+
+|
+|-- Usability
+|   -- Simple and intuitive UI for HR and Seniors
+|   -- Minimal learning curve
+|   -- Immediate feedback on actions
+|
+|-- Maintainability
+|   -- Modular code structure
+|   -- Well-documented codebase
+|   -- Easy to extend with new features
+|
+|-- Performance
+|   -- Fast response time for all operations
+|   -- Near-instant loading of intern lists
+|   -- Minimal delay on save/delete actions
+|
+|-- Reliability
+|   -- Data is always persisted to local SQLite
+|   -- No data loss on app crash
+|   -- Intern data is consistently accessible
+|
+|-- Security
+|   -- No external access
+|   -- Authentication required for all users
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,33 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-deployment-view]]
+
+
+== Testing Goals
+
+The primary goal of testing is to ensure the system is stable, reliable, and functions correctly for both HR and Senior Roles.
+Automated tests allow rapid feedback and safer refactoring.
+
+=== Tools and Frameworks
+
+Jest:
+
+Unit testing framework used to test application logic, services, utility functions and component behavior.
+
+Supertest:
+
+Userd to perform and end-to-end tests by simulating HTTP requests to the backend (REST API) and asserting expected responses
+
+Test Types::
+
+[options="header",cols="1,2"]
+|===
+|Test Type|Purpose
+| Unit tests |Test individual functions, services and logic
+| Integration tests |Test REST API endpoints with real routing, middlewares and DB access
+| Authentication tests |Verify login flow, id validation and access restrictions
+|===
+
+Execution::
+
+All tests are run locally with (test.bat)

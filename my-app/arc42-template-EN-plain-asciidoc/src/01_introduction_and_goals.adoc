@@ -1,0 +1,37 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-introduction-and-goals]]
+== Introduction and Goals
+
+This project supports HR processes by managing intern data.
+Senior users can view and edit intern information.
+System is designed to automate workflows for handling interns efficiently.
+It empowers HR teams to assign responsibilities, track intern progress, and manage statuses seamlessly.
+Furthermore, senior staff gain secure access to intern-related information, ensuring transparency and efficient collaboration.
+
+=== Requirements Overview
+
+HR users can create, view, edit, and delete interns.
+The application uses a React frontend and a Node.js backend with an SQLite database.
+Distinct views for both HR personnel and senior staff.
+Both HR and senior staff can access comprehensive intern information based on their respective roles.
+System integrates email functionality.
+
+=== Quality Goals
+
+Usability: System can be understood, learned, used and is attractive to users.
+Multi-user operation in the local network: Multiple users can access the application in the same local network.
+Functional Suitability: System provides functions that meet stated or impaled needs.
+
+=== Stakeholders
+
+HR Department: creates new intern profiles .
+IT Department: automatically receives tasks for account and permission assignments .
+Specialist Departments: confirm access to internal resources.
+
+[options="header",cols="1,2"]
+|===
+|Role/Name|Contact
+| HR Department |creates new intern profiles
+| IT Department | automatically receives tasks for account and permission assignments
+|===

@@ -1,0 +1,10 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-runtime-view]]
+== Runtime View
+
+=== Runtime Scenario 1
+image:Sequence Add.png[arc42]
+
+=== Runtime Scenario 2
+image:Sequence Login.png[arc42]                 

@@ -1,0 +1,8 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-design-decisions]]
+== Architecture Decisions
+
+React fpr UI: Shared language easier to maintain and develop.
+Local SQlite database: No need for a separate server, perfect for local deployment.
+Node.js for backend: Integraion with Javascript frontend.

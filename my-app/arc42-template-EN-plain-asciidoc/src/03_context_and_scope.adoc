@@ -1,0 +1,22 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-context-and-scope]]
+== Context and Scope
+
+Client-server web application architecture to ensure accessibility and ease of use by HR and senior staff.
+Role-based access control to differentiate HR users and senior staff permissions.
+RESTful API design to decouple front-end and back-end.
+
+=== Business Context
+
+Increase efficiency by automating intern data managment and notifications.
+Improve accuracy and transparency of intern information accessible to both HR and senior staff.
+Facilitate collaboration between HR and senior managment by providing a shared, real-time view of intern data.
+
+Frontend: A web interface accessible by HR personnel and senior staff, implemented using modern web technologies React.
+Backend: A RESTful API server responsible for business logic, data management, and authorization, built with Node.js.
+Database: A relational database SQLite storing intern data and user information.
+Authentication and Authorization: Role-based access control to distinguish between HR users and senior staff.
+Automated Testing: Tests are executed via a batch script (test.bat) that runs automated test suites against the backend and database to ensure system quality.
+
+image:Components.png[arc42]

@@ -1,0 +1,16 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-solution-strategy]]
+== Solution Strategy
+
+Separation of concerns: Frontend and backend are decoupled via RESTful APIs, enabling independent development, testing, and deployment.
+
+Role-based access control: Enforces clear separation of user permissions between HR staff and senior management.
+
+Automated testing integration: The test.bat script runs comprehensive automated tests on the backend and database to maintain system quality. Test data cleanup is mandated externally to ensure a reliable test environment.
+
+Data consistency and integrity: Business logic enforces validation and consistent state of intern records during CRUD operations.
+
+Technology stack selection: Utilizes proven web technologies React for frontend, Node.js for backend.
+
+Operational processes: External processes handle test data preparation, and deployment follows continuous integration and delivery practices to enable smooth updates.

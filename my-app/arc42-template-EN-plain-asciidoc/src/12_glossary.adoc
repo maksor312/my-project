@@ -1,0 +1,15 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-glossary]]
+== Glossary
+
+ Term         Definition                                                                   
+
+ HR           Department responsible for managing people and employee processes.
+ Intern       A new or temporary employee undergoing training.
+ Senior       An experienced employee who supervises or mentors interns.
+ SQLite       Lightweight, file-based relational database used to store interns data.
+ React        JavaScript library for building user interfaces.
+ Node.js      JavaScript runtime used to run backend code on the local machine.
+ CRUD         Create, Read, Update, Delete — basic operations on data records.
+ Jest         JavaScript testing framework used for writing and running unit tests.

@@ -1,0 +1,21 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-concepts]]
+== Cross-cutting Concepts
+
+Persistence Concept
+The system uses a relational database to store intern records.
+Data access follows standart CRUD operations.
+
+Authentication Concept
+Users must log in(no self registration).
+Authentication is based on email and password.
+
+Communication Concept
+Frontend and backend communicate with RESTful API using json.
+All requests made over HTTPS
+
+User Interface Concept
+The web interface is designed for simplicity and speed.
+Feedback is provided after actions like adding, deleting or updating interns.
+The UI adapts based on the user role, showwing differend available actions.

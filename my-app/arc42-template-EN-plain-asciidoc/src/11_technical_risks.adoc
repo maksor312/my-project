@@ -1,0 +1,8 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-technical-risks]]
+== Risks and Technical Debts
+
+Since the app is local and shared, any user can modify data, it leads to accidental edits.
+Application may slow down with a large number of records.
+Local database file may become unreadable due to disk errors or improper shutdown.

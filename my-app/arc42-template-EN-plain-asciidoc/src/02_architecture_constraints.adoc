@@ -1,0 +1,9 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-architecture-constraints]]
+== Architecture Constraints
+
+
+Before executing the automated test script(test.bat), all test interns must be removed.
+
+To ensure the tests run in a clean and controlled enviroment.

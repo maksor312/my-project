@@ -1,0 +1,101 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-building-block-view]]
+
+
+== Building Block View
+
+Frontend (React)
+Provides user interface for HR personnel and senior staff.
+Manages user interactions: creating, editing, deleting intern records.
+Displays notifications and intern details.
+Communicates with the backend via RESTful API.
+
+Backend (Node.js)
+
+Handles business logic and API endpoints.
+Manages authentication and role-based access control.
+Processes CRUD operations for intern records.
+Sends notifications to senior staff upon changes.
+Serves as the interface to the database.
+Runs validation and ensures data consistency.
+
+Database (SQLite)
+
+Stores intern data, user credentials, roles, and notifications.
+Provides persistent storage optimized for lightweight deployment.
+Supports transactional operations to ensure data integrity.
+Automated Testing (test.bat).
+Batch script that triggers automated test suites.
+Tests backend APIs and database operations.
+Requires pre-cleaning of test intern data before execution.
+
+=== Whitebox Overall System
+
+Main Subsystems and Modules:
+
+Frontend Subsystem (React):
+
+Components:
+
+InternList — displays the list of interns
+
+InternDetail — view and edit intern details
+
+UserAuthentication — handles login/logout and session management
+
+API Client: module for communicating with the backend via REST API
+
+Backend Subsystem (Node.js):
+
+API Layer: handles HTTP requests and routing
+
+Authentication & Authorization Module: verifies users and roles (HR or Senior)
+
+Intern Management Module: business logic for CRUD operations on interns
+
+Database Access Layer: interacts with SQLite database using ORM or raw queries
+
+Validation Module: validates data before saving
+
+Database (SQLite):
+Tables for users, interns.
+
+Testing Framework (triggered by test.bat):
+
+Collection of unit and integration tests for backend and database
+
+Requires test intern data cleanup before running to maintain consistency
+
+Important Interfaces::
+
+User Interface
+: Allows HR and Senior personnel to interact with the system.
+
+Technology: React (JavaScript), styled with CSS modules.
+
+Key Features:
+
+Add/Edit/Delete intern profiles
+
+Communication: Interacts with the local backend through fetch calls.
+
+Data Access Interface
+: Handles persistent storage of interns data.
+
+Technology: SQLite, accessed through JavaScript bindings.
+
+Responsibilities: Query filtered lists
+
+Test Interface
+: Used for automated testing of frontend logic and UI components.
+
+Technology: Jest
+
+Interface Usage:
+
+Mocks SQLite responses
+
+Tests form validation and UI logic
+
+Ensures isolation from real data and side effects
